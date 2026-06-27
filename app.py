@@ -324,7 +324,7 @@ def process_and_classify(audio_path):
     )
 
 # Build a professional, clean interface layout using gr.Blocks
-with gr.Blocks(title="Audio Deepfake Detection and Enhancement Pipeline") as demo:
+with gr.Blocks(title="Audio Deepfake Detection and Enhancement Pipeline", theme=gr.themes.Soft()) as demo:
     gr.Markdown(
         """
         # Audio Deepfake Detection and Enhancement Pipeline
@@ -392,4 +392,4 @@ with gr.Blocks(title="Audio Deepfake Detection and Enhancement Pipeline") as dem
     )
 
 if __name__ == "__main__":
-    demo.launch(theme=gr.themes.Soft())
+    demo.launch()
