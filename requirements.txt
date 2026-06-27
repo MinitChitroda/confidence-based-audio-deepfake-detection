@@ -1,0 +1,8 @@
+torch
+librosa
+soundfile
+pyrnnoise
+matplotlib
+numpy==1.26.4
+gradio
+pandas
