@@ -6,7 +6,11 @@ soundfile
 pyrnnoise
 matplotlib
 numpy==1.26.4
-gradio
 pandas
-huggingface_hub<1.0.0
-pydantic<2.10
+
+# Pinned to a known-stable compatible set
+gradio==4.44.1
+starlette==0.41.3
+huggingface_hub==0.27.1
+pydantic==2.9.2
+fastapi==0.115.12
