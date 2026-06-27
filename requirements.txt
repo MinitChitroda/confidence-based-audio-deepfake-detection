@@ -1,3 +1,4 @@
+--index-url https://download.pytorch.org/whl/cpu
 torch
 librosa
 soundfile
@@ -7,3 +8,4 @@ numpy==1.26.4
 gradio
 pandas
 huggingface_hub<1.0.0
+pydantic<2.10
